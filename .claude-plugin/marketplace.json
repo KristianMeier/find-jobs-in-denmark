@@ -1,0 +1,21 @@
+{
+  "name": "find-jobs-in-denmark",
+  "owner": {
+    "name": "Kristian Meier",
+    "url": "https://github.com/KristianMeier"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the find-jobs-in-denmark plugin."
+  },
+  "plugins": [
+    {
+      "name": "find-jobs-in-denmark",
+      "description": "Give it your CV. It derives the search words, searches five Danish job boards, downloads every ad and scores each job against your CV.",
+      "version": "0.1.0",
+      "source": "./",
+      "category": "productivity",
+      "author": { "name": "Kristian Meier", "url": "https://github.com/KristianMeier" },
+      "homepage": "https://github.com/KristianMeier/find-jobs-in-denmark"
+    }
+  ]
+}

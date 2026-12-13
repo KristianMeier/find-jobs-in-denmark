@@ -41,7 +41,7 @@ regel som for Jobnets backend-API.
 Jeg skriver CSV'en, brugeren kører én linje, og jeg tager over fra `.md`-filerne.
 
 ```powershell
-cd <pluginmappe>/skills/find-jobs-in-denmark
+cd <pluginmappe>/skills/find-jobs
 uv run --default-index https://pypi.org/simple scripts\download_jobs.py "<din mappe>/brutto-<dato>.csv"
 ```
 

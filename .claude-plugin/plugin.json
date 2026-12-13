@@ -1,11 +1,14 @@
 {
   "name": "find-jobs-in-denmark",
+  "displayName": "Find Jobs in Denmark",
   "version": "0.1.0",
-  "description": "Find job i Danmark ud fra et CV. Udleder selv søgeordene, søger på Jobnet, Jobindex og LinkedIn, og på it-jobbank og The Hub hvis CVet er et IT-CV. Henter annoncerne ned og vurderer hvert job på annonceteksten.",
-  "keywords": ["jobsøgning", "denmark", "jobnet", "jobindex", "linkedin", "it-jobbank", "thehub", "cv"],
+  "description": "Finds jobs in Denmark from your CV. Derives its own search words, searches Jobnet, Jobindex and LinkedIn, plus it-jobbank and The Hub when the CV is an IT CV, downloads every ad and scores each job against your CV.",
   "author": {
-    "name": "Kristian Meier"
+    "name": "Kristian Meier",
+    "url": "https://github.com/KristianMeier"
   },
   "homepage": "https://github.com/KristianMeier/find-jobs-in-denmark",
-  "repository": "https://github.com/KristianMeier/find-jobs-in-denmark"
+  "repository": "https://github.com/KristianMeier/find-jobs-in-denmark",
+  "license": "MIT",
+  "keywords": ["jobs", "job-search", "denmark", "cv", "jobnet", "jobindex", "linkedin", "it-jobbank", "thehub", "recruitment"]
 }

@@ -1,5 +1,5 @@
 ---
-name: find-jobs-in-denmark
+name: find-jobs
 description: >
   Find job i Danmark ud fra et CV. Brug denne skill, når brugeren vil finde nye job,
   lave en jobliste, screene job, hente jobannoncer ned, eller søge på en enkelt dansk
@@ -9,7 +9,7 @@ description: >
   find jobs in denmark, hent jobannoncerne ned.
 ---
 
-# find-jobs-in-denmark
+# find-jobs
 
 Brugeren skal give **to ting**. Intet andet.
 

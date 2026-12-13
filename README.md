@@ -33,19 +33,42 @@ danske CVer et IT-CV. Er svaret usikkert, stiller pluginnet ét spørgsmål.
 Målt på tre rigtige CVer: et udvikler-CV gav ja, to supply chain-CVer gav nej, hvert af dem
 med fem forretningsværktøjer og nul udviklingsværktøjer.
 
-## Sådan kommer du i gang
+## Install
 
-```bash
-# installer pluginnet i Claude Code
-/plugin install KristianMeier/find-jobs-in-denmark
+I Claude Code:
 
-# eller klon og peg på mappen
-git clone https://github.com/KristianMeier/find-jobs-in-denmark
+```
+/plugin install find-jobs-in-denmark --marketplace KristianMeier/find-jobs-in-denmark
+```
+
+Virker fra Claude Code 2.1.275. Er du på en ældre version, så tag de to skridt hver for sig:
+
+```
+/plugin marketplace add KristianMeier/find-jobs-in-denmark
+/plugin install find-jobs-in-denmark
 ```
 
 Så siger du til Claude:
 
 > Find job til mig. Mit CV ligger her: ~/cv.docx
+
+Skillen hedder `/find-jobs-in-denmark:find-jobs`, hvis du hellere vil kalde den ved navn.
+
+## Krav
+
+- **Claude Code.** Skrivebordsappen er den nemmeste, fordi browseren og dine filer så er
+  samme sted.
+- **Claude in Chrome**, i en Chrome-profil der er logget ind på LinkedIn. LinkedIn og Jobnet
+  læses gennem browseren, som et menneske ville, så din computer skal være tændt med Chrome
+  åben, mens søgningen kører.
+- **Python 3.11 eller nyere.** Bruges til at læse CVet, rense annoncerne og hente dem ned.
+- **`uv`**, til at hente annoncerne. Downloaderen er et `uv`-script med sine egne
+  afhængigheder. Har du en firmaopsat pakkespejl, skal du køre den med
+  `uv run --default-index https://pypi.org/simple`.
+- **Et CV** som docx, pdf, md eller txt. En skannet pdf uden tekstlag duer ikke, og
+  pluginnet siger det i stedet for at gætte.
+
+Ingen API-nøgler. Ingen konti ud over din egen LinkedIn.
 
 ## Hvad der ligger hvor
 
@@ -112,5 +135,4 @@ Version 0.1.0. Portalmekanikken er arvet fra et plugin, der har kørt rigtige s�
 fem portaler, så faldgruberne er målt. CV-trinnet, målingen og tekstporten er nye og er prøvet
 på rigtige CVer og rigtige annoncer, men ikke på en hel kørsel fra ende til anden endnu.
 
-Mangler: en licens. Uden en licensfil er alle rettigheder forbeholdt, så hvis andre skal kunne
-bruge det, skal der vælges en.
+Licens: MIT.
