@@ -1,0 +1,23 @@
+# Brugerens egne data hører ikke i pluginnet
+profil.md
+cv.md
+cv.txt
+maaling.json
+brutto-*.csv
+jobliste-*.xlsx
+*-ansoegning*
+9-job-downloads/
+annoncer/
+
+# CV-filer, uanset navn
+*cv*.docx
+*cv*.pdf
+*CV*.docx
+*CV*.pdf
+
+# Oprydning
+__pycache__/
+*.pyc
+.DS_Store
+desktop.ini
+*.bak-*
