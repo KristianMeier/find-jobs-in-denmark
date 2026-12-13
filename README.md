@@ -58,9 +58,10 @@ Skillen hedder `/find-jobs-in-denmark:find-jobs`, hvis du hellere vil kalde den 
 
 - **Claude Code.** Skrivebordsappen er den nemmeste, fordi browseren og dine filer så er
   samme sted.
-- **Claude in Chrome**, i en Chrome-profil der er logget ind på LinkedIn. LinkedIn og Jobnet
-  læses gennem browseren, som et menneske ville, så din computer skal være tændt med Chrome
-  åben, mens søgningen kører.
+- **Claude in Chrome**, i en Chrome-profil der er logget ind på LinkedIn. Søgningen på
+  LinkedIn og Jobnet kører i browseren, så din computer skal være tændt med Chrome åben,
+  mens den kører. Selve annoncerne hentes bagefter uden browseren, hvor det kan lade sig
+  gøre.
 - **Python 3.11 eller nyere.** Bruges til at læse CVet, rense annoncerne og hente dem ned.
 - **`uv`**, til at hente annoncerne. Downloaderen er et `uv`-script med sine egne
   afhængigheder. Har du en firmaopsat pakkespejl, skal du køre den med
@@ -117,8 +118,17 @@ grunden.
 - **Det søger ingen job for dig.** Det finder og vurderer. Det trykker ikke Ansøg, Easy Apply,
   Gem eller Send.
 - **Det skriver ikke ansøgninger.** Det er en anden opgave.
-- **Det omgår ikke portalernes vilkår.** Jobnet og LinkedIn læses gennem browseren, som en
-  person ville, ikke gennem udokumenterede endpoints.
+- **Det omgår ikke betalingsmure og logger sig ikke ind nogen steder.**
+
+Én ting skal du vide, før du installerer det: **LinkedIn-annoncer hentes gennem LinkedIns
+offentlige gæste-endpoint** (`jobs-guest`), ikke gennem din session, med browseren som
+reserve. Det kræver intet login og er hurtigere, men automatiseret adgang er i strid med
+LinkedIns brugeraftale, [paragraf 8.2](https://www.linkedin.com/legal/user-agreement).
+Selve søgningen på LinkedIn kører derimod i din egen browser, hvor du er logget ind.
+
+Downloaderen kører på din egen maskine og på dit eget ansvar. Vil du være på den sikre side,
+så slet `try_linkedin`-ruten i `scripts/download_jobs.py`, så falder den tilbage til
+browseren.
 
 ## Om målingerne i referencerne
 
